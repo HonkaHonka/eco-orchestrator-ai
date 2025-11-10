@@ -13,3 +13,13 @@ build/
 *.log
 data/models/
 .env
+src\__pycache__
+src\*.pyc
+src\*.pyo
+src\*.pyd
+ai\__pycache__/
+ai\*.pyc
+
+utilis\__pycache__/
+utilis\*.pyc
+utilis\*.pyo
